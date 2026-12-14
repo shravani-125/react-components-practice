@@ -1,16 +1,15 @@
 
 import { useState } from "react";
 
-import Header from "./components/Header";
-import Footer from "./components/Footer";
-import Card from "./components/card";
-import Button from "./components/Button";
-import Form from "./components/Form";
+import Header from "./components/Header.jsx";
+import Footer from "./components/Footer.jsx";
+import Card from "./components/Card.jsx";
+import Button from "./components/Button.jsx";
+import Form from "./components/Form.jsx";
 
 import "./App.css";
 
 function App() {
-
   const [count, setCount] = useState(0);
 
   // Student Data
@@ -56,7 +55,6 @@ function App() {
       <h1>Student Details</h1>
 
       <div className="student-container">
-
         {students.map((student) => (
           <Card
             key={student.id}
@@ -65,20 +63,17 @@ function App() {
             year={student.year}
           />
         ))}
-
       </div>
 
       <hr />
 
       {/* Button Practice */}
       <section className="button-section">
-
         <h2>Button Practice</h2>
 
         <h3>Count: {count}</h3>
 
         <div className="button-container">
-
           <Button
             text="Click Me"
             onClick={() => setCount(count + 1)}
@@ -88,9 +83,7 @@ function App() {
             text="Reset"
             onClick={() => setCount(0)}
           />
-
         </div>
-
       </section>
 
       <hr />
@@ -100,7 +93,6 @@ function App() {
 
       {/* Footer */}
       <Footer />
-
     </>
   );
 }
